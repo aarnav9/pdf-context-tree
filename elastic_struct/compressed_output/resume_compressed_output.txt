@@ -1,0 +1,33 @@
+page (Level 0) (Level 0): Page 1
+  paragraph (Level 1) (Level 1): aarnav devulapalli
+                paragraph (Level 8) (Level 8): Palo Alto, CA | aarnav@umd.edu | 443-876-2913 |
+                    paragraph (Level 10) (Level 10): LinkedIn | Github
+    header (Level 2) (Level 2): EDUCATION
+      paragraph (Level 3) (Level 3): College Park, MD University of Maryland Bachelor of Science in Computer Science and Mathematics 08/2022-12/2024 Coursework: Combinatorics, Probability Theory, Algorithms, Linear Algebra Theory, Compilers, Computer Systems
+    header (Level 2) (Level 2): EXPERIENCE
+      paragraph (Level 3) (Level 3): Geico Software Engineering Intern
+            paragraph (Level 6) (Level 6): Palo Alto, CA 06/2024 - 08/2024
+                  paragraph (Level 9) (Level 9): Core database probabilistic test data automation using databricks nb, snowflake, cassandra, a graph db, elastic search, graphql, and python transformers library, expecting a 99.98% (5000x) faster process.
+      paragraph (Level 3) (Level 3): University of Maryland Manifold AI Researcher
+            paragraph (Level 6) (Level 6): College Park, MD 08/2023 - 05/2024
+                  paragraph (Level 9) (Level 9): Novel topology-based classification alternative to KNN algorithms based on Einstein's theory of relativity. Training the model by inducing point masses on the manifold to warp it in order to generate classification sinks.
+      paragraph (Level 3) (Level 3): Anarchy (YC W23) LLM Intern
+          paragraph (Level 5) (Level 5): San Francisco, CA 09/2023 - 12/2023
+                  paragraph (Level 9) (Level 9): Contributed to solving tickets and issues utilizing git and GitHub, related to LLM and Anarchy library functionality.
+      paragraph (Level 3) (Level 3): Modo Labs Software Engineering Intern
+        paragraph (Level 4) (Level 4): Boston, MA 06/2023 - 08/2023 Auto-training functionality for custom GPT-3 instances with LangChain (retrieval augmented generation), Bs4 (AWS EC2, Flask API, Node.js). Accelerated training times with link tree traversal auto-training using Bs4 to 0.01% the original speed.
+      paragraph (Level 3) (Level 3): Apple Materials Research Intern
+              paragraph (Level 7) (Level 7): Santa Clara, CA 06/2021 - 03/2022
+                  paragraph (Level 9) (Level 9): Hexcomb case design to absorb impact energy. Simulated compression to a strain of 80% at a rate of 100/s. Algorithmically performed discrete transforms to reduce noise in the data set.
+    header (Level 2) (Level 2): PROJECTS
+      paragraph (Level 3) (Level 3): Python AOT Compiler (Python -> C++)
+                  paragraph (Level 9) (Level 9): This transpiler takes in a subset of Python code and converts it to type evaluated C++ code (13x faster).
+      paragraph (Level 3) (Level 3): Compiler (Racket -> x86)
+                  paragraph (Level 9) (Level 9): This compiler took in Racket code which it then parsed, optimized, and evaluated into an x86 instruction set.
+      paragraph (Level 3) (Level 3): Alpaca Trading Automation (Golang, Alpaca)
+                  paragraph (Level 9) (Level 9): Currently recording 8.15% profit per month on average (I don't think this profit will last forever but so far pretty successful).
+      paragraph (Level 3) (Level 3): Sentiment Analyzer (Python - Selenium, Vader)
+                  paragraph (Level 9) (Level 9): Created a project using selenium to search and scan the text of articles about Fortune 500 companies. Vader to analyze each sentence in each article, which was then averaged for a sentiment score for each company.
+    header (Level 2) (Level 2): SKILLS
+                paragraph (Level 8) (Level 8): Languages: GoLang, Python, Java, Ocaml, Racket, C++, C, Scala, JavaScript, Swift, x86 Assembly. Technologies: Node.js, Vader, Selenium, Beautiful Soup, Numpy, Pytorch, Pandas, AWS (Lambda, Elastic,
+                      paragraph (Level 11) (Level 11): Cloudwatch), REST APIs, Flask, Postman, LangChain, Azure, Snowflake, Cassandra, Spark, Kafka

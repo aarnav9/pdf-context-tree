@@ -1,0 +1,46 @@
+page (Level 0) (Level 0): Page 1
+  paragraph (Level 1) (Level 1): AARNAV DEVULAPALLI: 3109 Woodspring Dr, Abingdon, MD 21009 • 443-876-2913 • aarnav@terpmail.umd.edu • linkedin.com/in/aarnav27 • github.com/aarnav9
+  paragraph (Level 1) (Level 1): SKILLS: Ocaml, Racket, GoLang, Java, Python, JavaScript, C, Swift, C++, Mathematica, TypeScript, x86 Assembly. Node.js, Vader, Selenium, Beautiful Soup, Numpy, Pytorch, Pandas, AWS (Lambda, Elastic, Cloudwatch), REST APIs, Flask, Postman, LangChain, Docker, Junit.
+  paragraph (Level 1) (Level 1): EXPERIENCE: Software Engineering Intern • Berkshire Hathaway • New York, NY • 06/2024 – 08/2024
+    list_item (Level 2) (Level 2): -
+      paragraph (Level 3) (Level 3): Core database probabilistic test data automation using graphql, databricks nb, cassandra expecting a 99.65% faster process.
+  paragraph (Level 1) (Level 1): Manifold AI Researcher • University of Maryland • College Park, MD • 08/2023 – Current
+    list_item (Level 2) (Level 2): - -
+      paragraph (Level 3) (Level 3): Proposed a novel topology-based classiﬁcation alternative to KNN algorithms based on Einstein's theory of relativity. Training the model by inducing point masses on the manifold to warp it in order to generate classiﬁcation sinks.
+  paragraph (Level 1) (Level 1): LLM Intern • Anarchy (YC W23) • San Francisco, CA • 09/2023 – 12/2023
+    list_item (Level 2) (Level 2): -
+      paragraph (Level 3) (Level 3): Contributed to solving tickets and issues utilizing git and GitHub, related to LLM and Anarchy library functionality.
+  header (Level 1) (Level 1): Software Engineering Intern • Modo Labs • Boston, MA • 06/2023 – 08/2023
+    list_item (Level 2) (Level 2): - -
+      paragraph (Level 3) (Level 3): Created auto-training functionality for custom GPT-3 instances with LangChain and BeautifulSoup (AWS EC2, Flask API, Node.js). Accelerated training times with link tree traversal auto-training using BeautifulSoup to 0.0001% the original speed.
+  header (Level 1) (Level 1): Software Associate • University of Maryland • College Park, MD • 01/2023 – 04/2023
+    list_item (Level 2) (Level 2): - -
+      paragraph (Level 3) (Level 3): Monte Carlo simulation with Fortran scripts to examine asteroid composition. Applied Python to help automate redundant tasks (100x faster task completion).
+  header (Level 1) (Level 1): Materials Research Project • Apple • Santa Clara, CA • 06/2021 – 03/2022
+    list_item (Level 2) (Level 2): - -
+      paragraph (Level 3) (Level 3): Hexcomb case design to absorb impact energy. Simulated compression to a strain of 80% at a rate of 100/s.. Algorithmically performed discrete transforms to reduce noise in the data set.
+  header (Level 1) (Level 1): PROJECTS: Compiler (Racket -> x86)
+    list_item (Level 2) (Level 2): -
+      paragraph (Level 3) (Level 3): This compiler took in racket code which it then lexed, parsed, optimized, and evaluated into an x86 instruction set.
+  header (Level 1) (Level 1): Alpaca Trading Automation (Golang, Alpaca)
+    list_item (Level 2) (Level 2): -
+      paragraph (Level 3) (Level 3): Currently recording 8.15% proﬁt per month on average (I don’t think this proﬁt will last forever but so far pretty successful).
+  header (Level 1) (Level 1): Visualizing PDEs Project (Python)
+    list_item (Level 2) (Level 2): -
+      paragraph (Level 3) (Level 3): Utilized Python to solve partial differential equations using Fourier analysis for certain initial conditions and plot them over time.
+  header (Level 1) (Level 1): VsCode Extension (JavaScript - Node, Yeoman)
+    list_item (Level 2) (Level 2): -
+      paragraph (Level 3) (Level 3): Created a VS code extension that works on text in the editor for resumes. When the user highlights a portion to be edited, the extension calls the GPT-3 API, which is prompted to rewrite the text for resume optimization according to Harvard resume standards.
+  header (Level 1) (Level 1): Audio Analysis Project (Mathematica)
+    list_item (Level 2) (Level 2): -
+      paragraph (Level 3) (Level 3): Utilized Wolfram Mathematica to run Discrete Fourier Transforms on given .wav audio ﬁles.
+  header (Level 1) (Level 1): Sentiment Analyzer (Python - Selenium, Vader)
+    list_item (Level 2) (Level 2): - -
+      paragraph (Level 3) (Level 3): Created a project using selenium to search and scan the text of articles about Fortune 500 companies. Vader to analyze each sentence in each article, which was then averaged for a sentiment score for each company.
+  header (Level 1) (Level 1): Riemann Sum Calculator (C)
+    list_item (Level 2) (Level 2): -
+      paragraph (Level 3) (Level 3): This calculator took in a user-speciﬁed function and increment size to calculate the Riemann sum of the function.
+  header (Level 1) (Level 1): EDUCATION: University of Maryland, College Park, MD • 08/2022 – 12/2024
+    list_item (Level 2) (Level 2): -
+      paragraph (Level 3) (Level 3): Bachelor of Science — Computer Science and Mathematics
+  header (Level 1) (Level 1): COURSEWORK: Combinatorics and Graph Theory, Abstract Algebra, Real Analysis, Transform Methods, Number Theory, Linear Algebra, ODEs, OOP, Computer Systems, Vector Calculus, Probability Theory, Advanced Data Structures, Advanced Algorithms, Data Science, Language Theory, Compilers, Bioinformatics.

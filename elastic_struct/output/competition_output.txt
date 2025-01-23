@@ -1,0 +1,46 @@
+page (Level 0): Page 1
+  paragraph (Level 1): Contest Terms & Conditions - 2024 API Summit Hackathon
+    paragraph (Level 2): 1. How to Enter. Entry into the 2024 API Summit Hackathon must be made using the submission
+      paragraph (Level 3): form at https://konghq.com/conferences/kong-summit/hackathon-signup.  No purchase is
+      paragraph (Level 3): necessary to enter.  All valid entries must be received by Kong Inc. (“Kong”) between 09:00 a.m.
+      paragraph (Level 3): US Eastern time on September 1, 2024 and 5:00 p.m. US Eastern time on September 11, 2024.
+      paragraph (Level 3): ("Entry Deadline"). Kong assumes no responsibility for late, misidentified, or misdirected entries.
+    paragraph (Level 2): 2. Eligibility. Eligibility is limited to persons at least 18 years of age and who are legal residents of
+      paragraph (Level 3): any country in which  Kong is permitted to do business. There is no limit on the number of entries
+      paragraph (Level 3): per person.  The contest is void where prohibited or restricted by law and is subject to all
+      paragraph (Level 3): applicable federal, state and local laws and regulations.
+    paragraph (Level 2): 3. Contest Qualification. All entries must be valid as determined by Kong.
+    paragraph (Level 2): 4. Prizes. A $1,000 USD (or USD equivalent) gift card will be awarded to the top two 2024 API
+      paragraph (Level 3): Summit Hackathon submissions. A $500 USD (or USD equivalent) gift card will be awarded to the
+      paragraph (Level 3): 3rd-5th place contributions. Submissions may be made individually or as teams. Prize amounts
+      paragraph (Level 3): are awarded by submission. If a winning submission is made by a team, the prize will be shared
+      paragraph (Level 3): by all team members.
+    paragraph (Level 2): 5. Conditions of Participation. Participants agree to be bound by these rules and all decisions of
+      paragraph (Level 3): Kong.'s panel of judges, whose decisions will be final. All entries become the property of Kong
+      paragraph (Level 3): and will not be acknowledged or returned. Prizes must be claimed within 7 days of first attempted
+      paragraph (Level 3): notification or will be forfeited. Kong shall not be responsible for registration errors or for lost, late
+      paragraph (Level 3): or misdirected mail (including e-mail), or telecommunication or computer hardware or software
+      paragraph (Level 3): failures. If, for any reason, the fairness or integrity of the contest becomes compromised, Kong
+      paragraph (Level 3): reserves the right to terminate or modify the contest, and to disqualify any individual who tampers
+      paragraph (Level 3): with the entry process or the administration of the contest.
+    paragraph (Level 2): 6. Judging Process and Criteria. Judges will review and score all submissions, considering any
+      paragraph (Level 3): supporting materials submitted. Videos explaining your hack will be required for all submissions
+      paragraph (Level 3): to ensure the judges fully understand your hack and are therefore able to adequately judge your
+      paragraph (Level 3): submission. Judges will be asked to give a score of 1-10 to each submission along with
+      paragraph (Level 3): comments. These will be combined to give an overall score for each entry. All judges' scores will
+      paragraph (Level 3): then be combined and the highest-scoring entry will be selected as our grand prize winner.
+      paragraph (Level 3): Judges will consider the innovation, practicality, impactfulness, functionality, adherence to theme,
+      paragraph (Level 3): and presentation of each entry. The entry with the highest total score will be the winning entry. In
+      paragraph (Level 3): the event of a tie in overall score, the entry with the highest innovation points will win, and in the
+      paragraph (Level 3): event of a continued tie, the entry with the highest points impactfulness will win.
+page (Level 0): Page 2
+    header (Level 2): 7. Prize Notification and Publicity Permission. The Prize winners will be notified by the email
+      header (Level 3): provided in their submission within 5 business days of the event Entry Deadline.  Kong makes no
+      header (Level 3): warranties with regard to the Prizes. The Prizes are not transferable and the winner has no right
+      header (Level 3): of substitution (in cash or otherwise).  Kong reserves the right to substitute a prize of equal or
+      header (Level 3): greater value in its sole discretion. Acceptance of a prize constitutes winner’s permission for Kong
+      header (Level 3): to use winner’s name, photograph, likeness, voice, biographical and professional information and
+      header (Level 3): statements for advertising or publicity purposes, worldwide, and in all forms of media now known
+      paragraph (Level 3): or hereafter developed, in perpetuity, without further compensation.
+    paragraph (Level 2): 8. Sponsor. The sponsor of this promotion is: Kong Inc.,77 Geary, 5th Floor, San Francisco, CA
+      paragraph (Level 3): 94108, United States.

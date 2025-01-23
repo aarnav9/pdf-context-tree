@@ -1,0 +1,133 @@
+page (Level 0): Page 1
+                        header (Level 12): 8/22/24, 7:39 PM
+                            paragraph (Level 14): NVIDIA NCG Interview Form
+  header (Level 1): NVIDIA NCG Interview Form
+              paragraph (Level 7): Please note that there may be some technical/coding questions that will require use of a computer with internet access.
+            header (Level 6): NVIDIA will be closed for Labor Day on Monday, September 2nd. Please provide your interview availability for before or after that date. Thanks!
+      paragraph (Level 3): 1.
+        paragraph (Level 4): Legal First Name: *
+                  paragraph (Level 9): Aarnav
+      paragraph (Level 3): 2.
+        paragraph (Level 4): Legal Last Name: *
+                  paragraph (Level 9): Devulapalli
+      paragraph (Level 3): 3.
+        paragraph (Level 4): Preferred Name:
+                  paragraph (Level 9): Enter your answer
+      paragraph (Level 3): 4.
+        paragraph (Level 4): Confirm Resume Status *
+                    paragraph (Level 10): I confirm that I have submitted my most current and up-to-date resume as part of my ap-
+                    paragraph (Level 10): plication for the position.
+                    paragraph (Level 10): I will provide my coordinator with my most current and up-to-date resume for the position
+                    paragraph (Level 10): prior to my interview.
+                        paragraph (Level 12): https://forms.ofﬁce.com/Pages/ResponsePage.aspx?id=FT0IQ3NywUC32znv2czBeoUj_09FhsJDioylLWf5ZJBUNkRFSFdXVzJFTFlTRDBWN0Y5R05IS01JVS4u
+                          paragraph (Level 13): 1/6
+page (Level 0): Page 2
+                        header (Level 12): 8/22/24, 7:39 PM
+                            paragraph (Level 14): NVIDIA NCG Interview Form
+      paragraph (Level 3): 5.
+        paragraph (Level 4): What is the Job Requisition # you are providing availability for?
+                  paragraph (Level 9): The JR# can be found in the previous email from your coordinator. Ex: JR7564534
+                  header (Level 9): JR1978759
+      paragraph (Level 3): 6.
+        paragraph (Level 4): Coordinator Name *
+          paragraph (Level 5): Jessica Escobar
+      paragraph (Level 3): 7.
+        paragraph (Level 4): Coordinator's Email  *
+                    paragraph (Level 10): jessicae@nvidia.com
+      paragraph (Level 3): 8.
+        paragraph (Level 4): Interview Preference #1 Date *
+                  paragraph (Level 9): Please let us know a date you’d be available for an interview.
+                header (Level 8): NVIDIA will be closed for Labor Day on Monday, September 2nd. Please provide your interview availability for before or after that date. Thanks!
+          paragraph (Level 5): 9/4/2024
+      paragraph (Level 3): 9.
+        paragraph (Level 4): Interview Preference #1 Time Range (Ex: 10am-2pm PT) *
+                  paragraph (Level 9): Note that the best interview times are between 10 AM (PT) and 5 PM (PT) , but in the event that these times don’t work for you, we’ll work with the team to see what we can do.
+                header (Level 8): Please be sure to indicate a specific time zone.
+                  paragraph (Level 9): 10am - 5pm PT
+    paragraph (Level 2): 10.
+        paragraph (Level 4): Interview Preference #2 Date *
+                        paragraph (Level 12): https://forms.ofﬁce.com/Pages/ResponsePage.aspx?id=FT0IQ3NywUC32znv2czBeoUj_09FhsJDioylLWf5ZJBUNkRFSFdXVzJFTFlTRDBWN0Y5R05IS01JVS4u
+                          paragraph (Level 13): 2/6
+page (Level 0): Page 3
+                        header (Level 12): 8/22/24, 7:39 PM
+                            paragraph (Level 14): NVIDIA NCG Interview Form
+                  paragraph (Level 9): This date should be different from the previous date you selected.
+          paragraph (Level 5): 9/5/2024
+    paragraph (Level 2): 11.
+        paragraph (Level 4): Interview Preference #2 Time Range *
+                  paragraph (Level 9): 10am - 5pm PT
+    paragraph (Level 2): 12.
+        paragraph (Level 4): Interview Preference #3 Date *
+                  paragraph (Level 9): This date should be different from the previous dates you selected.
+          paragraph (Level 5): 9/10/2024
+    paragraph (Level 2): 13.
+        paragraph (Level 4): Interview Preference #3 Time Range *
+                  paragraph (Level 9): 10am - 5pm PT
+    paragraph (Level 2): 14.
+        paragraph (Level 4): Interview Preference #4 Date *
+                  paragraph (Level 9): This date should be different from the previous dates you selected.
+          paragraph (Level 5): 9/12/2024
+    paragraph (Level 2): 15.
+        paragraph (Level 4): Interview Preference #4 Time Range *
+                  paragraph (Level 9): 10am - 5pm PT
+    paragraph (Level 2): 16.
+        paragraph (Level 4): Graduation Date *
+                  paragraph (Level 9): If exact date is unknown, please choose anticipated graduation date.
+                        paragraph (Level 12): https://forms.ofﬁce.com/Pages/ResponsePage.aspx?id=FT0IQ3NywUC32znv2czBeoUj_09FhsJDioylLWf5ZJBUNkRFSFdXVzJFTFlTRDBWN0Y5R05IS01JVS4u
+                          paragraph (Level 13): 3/6
+page (Level 0): Page 4
+                        header (Level 12): 8/22/24, 7:39 PM
+                            paragraph (Level 14): NVIDIA NCG Interview Form
+          paragraph (Level 5): 12/17/2024
+    paragraph (Level 2): 17.
+        paragraph (Level 4): Expected Start Date *
+                  paragraph (Level 9): If exact date is unknown, please choose anticipated start date.
+          paragraph (Level 5): 1/5/2025
+    paragraph (Level 2): 18.
+        paragraph (Level 4): Do you have any pending offer deadlines? Please provide the date.  *
+                  paragraph (Level 9): If you have an approaching offer deadline, are you able to request an extension to accommodate the interview process with NVIDIA?
+                  paragraph (Level 9): Yes, I have until October 16th to sign another offer, I think I can request an extension so I should be able to fully accommodate the interview process with NVIDIA
+    paragraph (Level 2): 19.
+        paragraph (Level 4): Are you legally authorized to work in (the United States/Canada)? *
+                    paragraph (Level 10): Yes
+                    paragraph (Level 10): No
+    paragraph (Level 2): 20.
+        paragraph (Level 4): Will you now or in the future require sponsorship for employment visa status (e.g. J1, F1, H-1B visa status, etc.) *
+                    paragraph (Level 10): Yes
+                    paragraph (Level 10): No
+    paragraph (Level 2): 21.
+        paragraph (Level 4): Provide the preferred email address for your confirmation *
+                  paragraph (Level 9): aarnavsdevulapalli@gmail.com
+                        paragraph (Level 12): https://forms.ofﬁce.com/Pages/ResponsePage.aspx?id=FT0IQ3NywUC32znv2czBeoUj_09FhsJDioylLWf5ZJBUNkRFSFdXVzJFTFlTRDBWN0Y5R05IS01JVS4u
+                          paragraph (Level 13): 4/6
+page (Level 0): Page 5
+                        header (Level 12): 8/22/24, 7:39 PM
+                            paragraph (Level 14): NVIDIA NCG Interview Form
+    paragraph (Level 2): 22.
+        paragraph (Level 4): Please select your pronouns
+                    paragraph (Level 10): They / Them / Theirs
+                    paragraph (Level 10): She / Her / Hers
+                    paragraph (Level 10): He / Him / His
+                    paragraph (Level 10): Prefer Not to Answer
+    paragraph (Level 2): 23.
+        paragraph (Level 4): If you have a disability, would you like us to contact you for an accommodation for this interview?
+                  paragraph (Level 9): NVIDIA is proud to be an equal opportunity employer and committed to fostering a diverse environment. NVIDIA is committed to offering reasonable accommodations, upon request, to job applicants with disabilities.
+                  paragraph (Level 9): Examples: Extended interview time, longer breaks, captions, etc.
+                    paragraph (Level 10): Yes
+                    paragraph (Level 10): No
+                    paragraph (Level 10): Prefer Not to Answer
+    paragraph (Level 2): 24.
+        paragraph (Level 4): Please include any additional information we may find helpful in regard to scheduling your interview.
+                  paragraph (Level 9): Enter your answer
+                      paragraph (Level 11): This content is created by the owner of the form. The data you submit will be sent to the form owner. Microsoft is not responsible for the privacy or security practices of its customers, including those of this form owner. Never give out your
+                        paragraph (Level 12): https://forms.ofﬁce.com/Pages/ResponsePage.aspx?id=FT0IQ3NywUC32znv2czBeoUj_09FhsJDioylLWf5ZJBUNkRFSFdXVzJFTFlTRDBWN0Y5R05IS01JVS4u
+                          paragraph (Level 13): 5/6
+                              figure (Level 15): Figure
+page (Level 0): Page 6
+                        header (Level 12): 8/22/24, 7:39 PM
+                      paragraph (Level 11): password.
+                            paragraph (Level 14): NVIDIA NCG Interview Form
+                      paragraph (Level 11): Microsoft Forms | AI-Powered surveys, quizzes and polls Create my own form
+                      paragraph (Level 11): The owner of this form has not provided a privacy statement as to how they will use your response data. Do not provide personal or sensitive information. | Terms of use
+                        paragraph (Level 12): https://forms.ofﬁce.com/Pages/ResponsePage.aspx?id=FT0IQ3NywUC32znv2czBeoUj_09FhsJDioylLWf5ZJBUNkRFSFdXVzJFTFlTRDBWN0Y5R05IS01JVS4u
+                          paragraph (Level 13): 6/6

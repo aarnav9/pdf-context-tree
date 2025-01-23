@@ -1,0 +1,59 @@
+page (Level 0) (Level 0): Page 1
+              paragraph (Level 7) (Level 7): Computational Methods
+                paragraph (Level 8) (Level 8): Summer II 2024
+  header (Level 1) (Level 1): HOMEWORK 9
+    paragraph (Level 2) (Level 2): Due Date: Wednesday, August 14, 11:59pm (EDT)
+    paragraph (Level 2) (Level 2): Instructions: Some of the problems may require MATLAB. Please follow the guidelines specified in the ELMS module “How to Submit Homework”. Upload to Gradescope when completed. All submissions should be your own work.
+      paragraph (Level 3) (Level 3): 1. Use the Method of Undetermined Coefficients to find the quadrature rule with high-
+        paragraph (Level 4) (Level 4): est degree of precision, that has the form
+                        paragraph (Level 12) (Level 12): (cid:90) 1
+                                                  paragraph (Level 25) (Level 25): 0
+                            paragraph (Level 14) (Level 14): f (x) dx ≈ Af (0) + Bf ′(0) + Cf (2)
+      paragraph (Level 3) (Level 3): 2.
+          paragraph (Level 5) (Level 5): (a) Find a Gaussian quadrature formula of the form (cid:90) ∞
+                                paragraph (Level 16) (Level 16): f (x)e−x dx ≈ A0f (x0) + A1f (x1),
+                                                    paragraph (Level 26) (Level 26): 0
+            paragraph (Level 6) (Level 6): that is exact for all polynomials of degree ≤ 3. Hint: Use the orthogonal La- guerre polynomials. You may use MATLAB to evaluate any required integrals.
+          paragraph (Level 5) (Level 5): (b) Find a quadrature formula of the form (cid:90) ∞
+                          paragraph (Level 13) (Level 13): f (x)e−x2 dx ≈ A0f (x0) + A1f (x1) + A2f (x2),
+                                                paragraph (Level 24) (Level 24): −∞
+            paragraph (Level 6) (Level 6): that is exact for all polynomials of degree ≤ 5. Hint: Use orthogonal Hermite polynomials. You may also use that (cid:82) ∞ −∞ x2e−x2dx = √
+                                                      paragraph (Level 27) (Level 27): −∞ e−x2dx =
+                                          paragraph (Level 21) (Level 21): π and (cid:82) ∞
+                                        paragraph (Level 20) (Level 20): √
+                                              paragraph (Level 23) (Level 23): 1 2
+                  paragraph (Level 9) (Level 9): π.
+      paragraph (Level 3) (Level 3): 3. Consider the following equation on the interval 0 ≤ t ≤ 20:
+                    paragraph (Level 10) (Level 10): y′ = 1.3y − 0.25y2 + 2 sin(t) − 0.005y
+                                    paragraph (Level 18) (Level 18): (cid:90) t
+                                                        paragraph (Level 28) (Level 28): 0
+                                      paragraph (Level 19) (Level 19): y(s) ds;
+                                            paragraph (Level 22) (Level 22): y(0) = 8.
+        paragraph (Level 4) (Level 4): Use the forward Euler method with h = 0.1 to find a numerical solution. For the integral term use the trapezoid rule approximation. Using MATLAB, obtain an ap- proximation solution wi ≈ y(ti), and plot it. [You only need to submit the code and plot, not the list of values {wi}.]
+      paragraph (Level 3) (Level 3): 4. For the ODE y′ = f (t, y), three numerical schemes are given below. For each, state if
+        paragraph (Level 4) (Level 4): the method is A-stable, conditionally stable, or unstable.
+          paragraph (Level 5) (Level 5): (a) wi+1 = wi + h (b) wi+1 = wi + h (c) wi+1 = wi + h
+                      paragraph (Level 11) (Level 11): 3 [f (ti, wi) + 2f (ti+1, wi+1)] 4 [5f (ti, wi) − f (ti+1, wi+1)] 5 [−2f (ti, wi) + 7f (ti+1, wi+1)]
+        paragraph (Level 4) (Level 4): Also find the local truncation error for (a).
+page (Level 0) (Level 0): Page 2
+    header (Level 2) (Level 2): EXTRA PROBLEMS (NOT GRADED)
+    paragraph (Level 2) (Level 2): To keep this homework at a reasonable length and due to time constraints, it doesn’t contain composite quadrature problems or topics from the last ODE lecture. The prob- lems below deal with composite quadrature, and MATLAB routines for solving ODEs. These won’t be graded but are provided in case you’d like to work on them. The sec- ond problem involves the famous Lorenz attractors from chaos theory and atmospheric dynamics.
+      paragraph (Level 3) (Level 3): 1. Consider the integral I =
+                            paragraph (Level 14) (Level 14): (cid:90) 1
+                                                    paragraph (Level 26) (Level 26): 0
+                              paragraph (Level 15) (Level 15): e3x dx.
+          paragraph (Level 5) (Level 5): (a) If using the composite trapezoid rule, how many subintervals are needed to approximate the integral to within an absolute error of 10−8? What if instead we use the composite Simpson rule?
+          paragraph (Level 5) (Level 5): (b) Implement the composite trapezoid rule and the composite Simpson rule in
+            paragraph (Level 6) (Level 6): MATLAB. For n = 10p, with p = 1, 2, 3, 4, keep track of the errors ET (n) = |I − T (f, n)| and ES(n) = |I − S(f, n)|, where T (f, n) and S(f, n) de- note the trapezoid and Simpson rules with n subintervals. Plot ET and ES for the given values of n on the same plot (use logarithmic axes for better scaling). Does your plot agree with the analysis performed in part (a)?
+            paragraph (Level 6) (Level 6): Pro tip: Vectorize your code (for the nodes, function values, summations) if possible, instead of using ’for loops’, otherwise the run-time can be very slow - especially for the p = 4 case.
+      paragraph (Level 3) (Level 3): 2. The MATLAB solvers ode45 and ode15s are high order methods used to solve
+        paragraph (Level 4) (Level 4): ODE (both single equations and systems).
+          paragraph (Level 5) (Level 5): (a) Review the MATLAB documentation (i.e. on the MathWorks site) for solving
+            paragraph (Level 6) (Level 6): systems using ode45 (the syntax for ode15s is similar).
+          paragraph (Level 5) (Level 5): (b) Consider the following system of ODEs. These are the Lorenz equations meant
+            paragraph (Level 6) (Level 6): to be a crude model of atmospheric circulation.
+                                  paragraph (Level 17) (Level 17): y′ 1 = σ(y2 − y1) y′ 2 = ry1 − y2 − y1y3 y′ 3 = y1y2 − by3,
+            paragraph (Level 6) (Level 6): where σ = 10, b = 8/3, r = 28, and the initial values are y1(0) = y3(0) = 0 and y2(0) = 1. Solve this system using ode45 on the interval [0, 100]. Plot the graph of one of the functions yi(t) (i = 1, 2 or 3), and the graph of one of the phase plane trajectories (i.e. with points (y1, y2), (y2, y3), or (y1, y3)). You may turn in all six graphs if desired.
+          paragraph (Level 5) (Level 5): (c) Repeat part (b) using instead ode15s. Do your graphs look similar? Plot them in the same figure to check how close they are. Do you suspect one method is
+page (Level 0) (Level 0): Page 3
+            paragraph (Level 6) (Level 6): more accurate than the other? Or are they both potentially numerically innacu- rate after a short time? Check the number of time steps that ode45 uses. Do you suspect the system might be stiff? [By tightening the default error tolerances in ode45 and ode15s, you can check the methods agree for longer times, but will still eventually end up being different. This is an example of a chaotic system and is what makes weather prediction very difficult. In fact perturbing the initial conditions by even a tiny amount will result in very different solutions after long times.]

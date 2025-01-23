@@ -1,0 +1,29 @@
+page (Level 0): Page 1
+  paragraph (Level 1): Anirud Aggarwal
+                    paragraph (Level 10): 650-625-7051 | aggarwal.anirud@gmail.com | LinkedIn | GitHub | Medium
+    header (Level 2): PROGRAMMING LANGUAGES AND TECHNOLOGIES Languages: Python, Java, C, C++, OCaml, Rust, JavaScript, Golang, Lua, SQL, Bash, MATLAB, MIPS Assembly Technologies: PyTorch, TensorFlow, OpenCV, NumPy, Pandas, Matplotlib, sklearn, Flask, Linux, Git, CAD
+    header (Level 2): EDUCATION
+    paragraph (Level 2): University of Maryland, College Park ● BS Computer Science (Machine Learning Track); BS Applied Mathematics; President’s Scholarship
+              paragraph (Level 7): Expected May 2025 4.0 GPA
+    header (Level 2): EXPERIENCE
+    paragraph (Level 2): Software Engineering Intern, Amazon AWS Nitro ● Building early EC2 AWS failure detection tool to augment Core Operations
+          paragraph (Level 5): Seattle, WA | May 2024 - Aug 2024
+    paragraph (Level 2): Software Engineering Intern, Anello Photonics ● Developed multi processed Python script with a ﬁne-tuned LZMA-based algorithm, achieving 90% compression on
+        paragraph (Level 4): Sunnyvale, CA | July 2023 - Jan 2024
+                  paragraph (Level 9): large CSV ﬁles for large-scale QA test data ingestion, processing, and archiving
+                paragraph (Level 8): ● Deployed custom GPIO controller for parallelized automated gyroscope regression testing, requiring complex register
+                  paragraph (Level 9): manipulation over I2C via an FTDI board
+                paragraph (Level 8): ● Collaborated on CES demo design with executives to market new gyroscope, ensuring 4-day nonstop live performance ● Overhauled dual GPS heading calibration with novel ML tool, cutting stationary convergence time from 5 to 1 minute ● Architected a robust test infrastructure with standardized logging protocols and test-driven development (TDD)
+                  paragraph (Level 9): standards for silicon photonic gyroscopes, enhancing troubleshooting eﬃciency and system scalability
+    paragraph (Level 2): Undergraduate Researcher, Microelectronics at Maryland ● Investigated real-time low-compute variational autoencoders in wearables to reduce failure rate of vascular surgery ● Pioneered training and inference speed-ups for denoising deep learning on memory-constrained microprocessors ● Expanded Dr. Shah's seminal research in real-time vascular ﬂow processing, aiding potential surgical advances
+      paragraph (Level 3): College Park, MD | April 2023 - Dec 2023
+    paragraph (Level 2): Engineering Team Member, Autonomous Micro Air Vehicle Team ● Designed and fabricated parts for ﬁrst responder operated semi-autonomous search and rescue drones ● Introduced ﬁrst-of-a-kind lightweight bidirectional speaker-mic enclosure, securing 1st place in competitions
+      paragraph (Level 3): College Park, MD | Sept 2022 - May 2023
+    paragraph (Level 2): Lead Software Developer, Wondur ● Wrote and launched ensemble recommendation system using ML and SVD techniques for sparse and noisy data ● Optimized database queries and streamlined the app, database, and ML pipeline for faster, more responsive app ● Introduced a graph-based smart itinerary planning algorithm, increasing app’s freemium value proposition
+            paragraph (Level 6): Remote | Dec 2020 - Sept 2022
+    paragraph (Level 2): PROJECTS Real Time Face Detection, Recognition, and Selective Blurring | Paper ● Built scalable real-time face detection, recognition, and blurring application to protect pedestrian privacy in live streams ● Wrote pipeline of CNN multi-face detection, occlusion-robust Kalman ﬁlter tracking, and few-shot face recognition ● Successfully blur 98% of faces at 45 FPS on comprehensive benchmark with average 0.8 IOU compared to TinaFace
+    paragraph (Level 2): AI-Enabled Digital Stethoscope | Paper ● Engineered a low-cost stethoscope to detect heart arrhythmias using deep learning and custom hardware ● Trained BiLSTM to 0.98 AUC on processed ECG data; transfer learned to PCG recordings for 80% accuracy ● Utilized Keras for model training, Arduino for hardware signal processing, Flutter and Flask for app deployment
+    paragraph (Level 2): Snake Game Reinforcement Learning Gym ● Created an OpenAI Gym environment to interact with Google's Snake Game using reinforcement learning ● Developed a computer vision algorithm that utilizes color thresholding, digit recognition, edge/contour detection ● Achieved faster than real-time gameplay in a manner indistinguishable from a human user ● Implemented well-documented library that supports standard reinforcement learning algorithms with a drop-in API
+    paragraph (Level 2): CERTIFICATIONS AND AWARDS ● Certiﬁed Tensorﬂow Developer for solving vision, audio, and text deep learning problems; host TensorFlow talks
+                  paragraph (Level 9): through Google’s Developer Student Club
+                paragraph (Level 8): ● Won 1st place at MasseyHacks VII and TeenHacksLI Hackathons ● Selected as one of 50 teams globally invited to Pinnacle, dubbed the “Olympics of Hackathons” ● President’s Volunteer Service Award for 100+ hours of Computer Science teaching to elementary and middle schoolers
