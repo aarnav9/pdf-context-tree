@@ -1,7 +1,6 @@
 import os
-import re
 from fuzzywuzzy import fuzz
-from collections import deque
+from tree_io import parse_tree_line
 
 class TreeNode:
     def __init__(self, text, element_type, level):
@@ -37,9 +36,7 @@ class TreeSearcher:
         stack = [root]
 
         for line in lines:
-            level = (len(line) - len(line.lstrip())) // 2
-            content = line.strip()
-            element_type, text = content.split(': ', 1)
+            element_type, text, level = parse_tree_line(line)
             
             while len(stack) > level + 1:
                 stack.pop()
@@ -197,7 +194,7 @@ class TreeSearcher:
 
 if __name__ == "__main__":
     current_directory = os.path.dirname(os.path.abspath(__file__))
-    output_directory = os.path.join(current_directory, 'pruned_output')
+    output_directory = os.path.join(current_directory, 'compressed_output')
     results_directory = os.path.join(current_directory, 'search_results')
     searcher = TreeSearcher(output_directory, results_directory)
     query = input("Enter search query: ")

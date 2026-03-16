@@ -1,4 +1,5 @@
 import os
+from tree_io import parse_tree_line
 
 class TreeNode:
     def __init__(self, element_type, text, level):
@@ -13,9 +14,7 @@ def parse_tree(file_path):
     root = TreeNode("root", "", -1)
     stack = [root]
     for line in lines:
-        level = (len(line) - len(line.lstrip())) // 2
-        content = line.strip()
-        element_type, text = content.split(': ', 1)
+        element_type, text, level = parse_tree_line(line)
         while len(stack) > level + 1:
             stack.pop()
         node = TreeNode(element_type, text, level)
