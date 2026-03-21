@@ -1,4 +1,4 @@
-# PDF Context Tree
+# pdf-context-tree
 
 `elastic-struct` is a Python project for turning PDFs into searchable hierarchical text structures that are more useful for LLM retrieval and context construction. It extracts layout-aware text using font size, weight, indentation, and grouping heuristics, writes the result as a tree, compresses repeated nodes, and supports fuzzy search over the generated structure.
 
